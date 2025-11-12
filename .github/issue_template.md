@@ -1,6 +1,26 @@
-<!-- Have you searched for similar issues? Before submitting this issue, please check the open issues and add a note before logging a new issue.
-PLEASE USE THE TEMPLATE BELOW TO PROVIDE INFORMATION ABOUT THE ISSUE.
-INSUFFICIENT INFO WILL GET THE ISSUE CLOSED. IT WILL ONLY BE REOPENED AFTER SUFFICIENT INFO IS PROVIDED-->
+# Issue Title
 
-## Description 
-<!--Provide a brief description of the issue-->
+## Description
+A clear and concise description of the issue.
+
+## Steps To Reproduce
+1. Step one
+2. Step two
+3. Step three
+
+## Expected Behavior
+Please describe what you expect to happen.
+
+## Actual Behavior
+Please describe what actually happens.
+
+## Screenshots
+If applicable, add screenshots to help explain your issue.
+
+## Additional Context
+Add any other context about the problem here.
+
+## Environment
+- Operating System: [e.g., Windows, macOS, Linux]
+- Browser Version: [e.g., Brave version]
+- Any other relevant information
