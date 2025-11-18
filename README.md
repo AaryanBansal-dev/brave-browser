@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository holds the build tools needed to build the Brave desktop browser for macOS, Windows, and Linux.  In particular, it fetches and syncs code from the projects defined in `package.json` and `src/brave/DEPS`:
+This repository holds the build tools needed to build the Brave desktop browser for macOS, Windows, and Linux. In particular, it fetches and syncs code from the projects defined in `package.json` and `src/brave/DEPS`:
 
   - [Chromium](https://chromium.googlesource.com/chromium/src.git)
     - Fetches code via `depot_tools`.
@@ -57,8 +57,8 @@ npm install
 
 npm run init
 ```
-brave-core based android builds should use `npm run init -- --target_os=android --target_arch=arm` (or whichever CPU type you want to build for)
-brave-core based iOS builds should use `npm run init -- --target_os=ios`
+brave-core based android builds should use `npm run init -- --target_os=android --target_arch=arm` (or whichever CPU type you want to build for).
+brave-core based iOS builds should use `npm run init -- --target_os=ios`.
 
 You can also set the target_os and target_arch for init and build using:
 
@@ -67,9 +67,9 @@ npm config set target_os android
 npm config set target_arch arm
 ```
 
-Additional parameters needed to build are documented at https://github.com/brave/brave-browser/wiki/Build-configuration
+Additional parameters needed to build are documented at https://github.com/brave/brave-browser/wiki/Build-configuration.
 
-Internal developers can find more information at https://github.com/brave/devops/wiki/%60.env%60-config-for-Brave-Developers
+Internal developers can find more information at https://github.com/brave/devops/wiki/%60.env%60-config-for-Brave-Developers.
 
 ## Build Brave
 The default build type is component.
@@ -105,7 +105,7 @@ To run a debug build (Component build with is_debug=true):
 ```bash
 npm run build -- Debug
 ```
-NOTE: the build will take a while to complete. Depending on your processor and memory, it could potentially take a few hours.
+**NOTE:** the build will take a while to complete. Depending on your processor and memory, it could potentially take a few hours.
 
 ## Run Brave
 To start the build:
