@@ -16,7 +16,7 @@ Table of contents
   - [Triage help](#triage-help)
 
 ## How can you contribute?
-Brave welcomes contributions of all kinds! You can make a huge impact without writing a single line of code
+Brave welcomes contributions of all kinds! You can make a huge impact without writing a single line of code.
 
 ### Help triage issues
 One of the easiest ways to help is to [look through our issues tab](https://github.com/brave/brave-browser/issues)
@@ -78,7 +78,7 @@ Once you're set up, there are a few tips we can suggest:
 
 * Make a new branch for your work. It helps to have a descriptive name, like `fix-fullscreen-issue`.
 * Make commits in logical units. If needed, run `git rebase -i` to squash commits before opening a pull request.
-* New features and most other pull requests require a new [test](https://github.com/brave/brave-browser/wiki/Tests) to be written before the pull request will be accepted.  Some exceptions would be a tweak to an area of code that doesn't have tests yet, text changes, build config changes, things that can't be tested due to test suite limitations, etc.
+* New features and most other pull requests require a new [test](https://github.com/brave/brave-browser/wiki/Tests) to be written before the pull request will be accepted. Some exceptions would be a tweak to an area of code that doesn't have tests yet, text changes, build config changes, things that can't be tested due to test suite limitations, etc.
 * Use GitHub [auto-closing keywords](https://help.github.com/articles/closing-issues-via-commit-messages/) in the commit message, and make the commit message body as descriptive as necessary. Ex:
 
 ````
@@ -94,7 +94,7 @@ Once you're set up, there are a few tips we can suggest:
 * JavaScript unit tests can be run from the `src/brave` directory using `npm run test-unit`
 
 
-### Keeping your fork up to sync
+### Keeping your fork in sync
 - Both `brave-browser` and `brave-core` clone themselves with the remote `origin` being upstream, so you can update either using `git pull`.
 - Once `origin` is fetched, you can rebase your `master` branch against `origin/master`
     ```sh
@@ -112,7 +112,7 @@ An easier strategy might be to keep `origin` in sync and then create branches ba
 After the changes are made in your branch, you're ready to submit a patch. Patches on GitHub are submitted in the format of a pull request.
 
 #### Considerations before submitting a pull request
-Some helpful things to consider before submitting your work
+Some helpful things to consider before submitting your work:
 * Did you manually test your new change?
 * Does your pull request fix multiple issues? If so, you may consider breaking into separate pull requests.
 * Did you include tests? (we currently have unit tests, browser tests, and JavaScript unit tests)
